@@ -4,11 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PlateCheck | Home</title>
+    <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
     <header>
         <a href="index.html">
-            <img src="media/images/platecheck_logo.png" alt="PlateCheck Logo">
+            <img id = "logo" src="media/images/platecheck_logo.png" alt="PlateCheck Logo">
         </a>
 
         <nav>
@@ -22,7 +23,7 @@
 
     <main>
         <div id = "hero">
-            <img src="media/images/platecheck_hero.png" alt="Portioned Plate of Food">
+            <img src="media/images/platecheck_hero.png" alt="Portioned Plate of Food" id = "hero-image">
 
             <h1>What's on your plate?</h1>
             <h3>Track your meals, set a goal, and see your progress at a glance.</h3>
@@ -36,23 +37,29 @@
         </div>
 
         <div id = "feature-cards">
-            <img src="media/images/platecheck_icon1.png" alt="">
-            <h2>Log Meals</h2>
-            <p>Quickly add your breakfast, lunch, dinner, and snacks so you never forget what you ate.</p>
 
-            <img src="media/images/platecheck_icon2.png" alt="">
-            <h2>Set a Goal</h2>
-            <p>Pick a nutrition goal that matters to you, like eating more fiber, drinking more water, or cutting back on sugar.</p>
+            <section>
+                <img src="media/images/platecheck_icon1.png" alt="" id = "log-meals-img">
+                <h2>Log Meals</h2>
+                <p>Quickly add your breakfast, lunch, dinner, and snacks so you never forget what you ate.</p>
+            </section>
+            
+            <section>
+                <img src="media/images/platecheck_icon2.png" alt="" id = "set-goals-img">
+                <h2>Set a Goal</h2>
+                <p>Pick a nutrition goal that matters to you, like eating more fiber, drinking more water, or cutting back on sugar.</p>
+            </section>
 
-            <img src="media/images/platecheck_icon3.png" alt="">
-            <h2>See Progress</h2>
-            <p>Check your daily summary to see how close you are to reaching your goal.</p>
-
+            <section>
+                <img src="media/images/platecheck_icon3.png" alt="" id = "see-progress-img">
+                <h2>See Progress</h2>
+                <p>Check your daily summary to see how close you are to reaching your goal.</p>
+            </section>
             
         </div>
 
         <div id = "summary-section">
-            <img src="" alt="Daily Summary Screenshot">
+            <img src="media/images/platecheck_phone.png" alt="Daily Summary Screenshot">
             <h2>You Choose Your Summary</h2>
             <p>What makes PlateCheck different is that you decide what shows up in your daily summary. If your goal is to eat more fiber, your summary shows how much fiber you've had today and how much you have left. No cluttered charts, just the numbers you care about. Give PlateCheck a try. What's on your plate?</p>
         </div>
