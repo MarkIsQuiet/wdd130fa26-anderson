@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How It Works</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #2E5E3A;
+        }
+
+        .page {
+            max-width: 1000px;
+            margin: 20px auto;
+            border: 2px solid #777777;
+            background: #ffffff;
+        }
+
+        .page header {
+            min-height: 90px;
+            margin: 16px 16px 0;
+            background: #4CAF50;
+        }
+
+        .page #logo {
+            border: 2px solid #ffffff;
+            border-radius: 10px;
+        }
+
+        .page nav a {
+            width: 150px;
+            height: 34px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid #ffffff;
+            border-radius: 10px;
+        }
+
+        .page-title {
+            margin: 12px 16px 0;
+            min-height: 110px;
+            display: grid;
+            place-items: center;
+            text-align: center;
+            border: 2px solid #777777;
+            background: #ffffff;
+            padding: 20px;
+        }
+
+        .page-title h1 {
+            margin: 0;
+            line-height: 1.4;
+        }
+
+        main {
+            margin: 0 16px;
+        }
+
+        .how-it-works {
+            margin: 0;
+        }
+
+        .feature-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-top: 18px;
+        }
+
+        .feature-row > div {
+            min-height: 250px;
+            border: 2px solid #777777;
+            background: #ffffff;
+        }
+
+        .feature-row .step-copy {
+            padding: 26px;
+        }
+
+        .feature-row .step-copy h3 {
+            margin: 0 0 12px;
+            color: #4CAF50;
+        }
+
+        .feature-row .step-copy p {
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        .feature-row .feature-image {
+            display: grid;
+            place-items: center;
+            padding: 14px;
+        }
+
+        .feature-row .feature-image img {
+            max-width: 100%;
+            max-height: 220px;
+            object-fit: contain;
+            border-radius: 10px;
+        }
+
+        .tips {
+            margin-top: 18px;
+            min-height: 190px;
+            padding: 24px 32px;
+            border: 2px solid #777777;
+            background: #ffffff;
+        }
+
+        .tips h3 {
+            margin: 0 0 16px;
+            text-align: center;
+            color: #4CAF50;
+        }
+
+        .tips p {
+            max-width: 760px;
+            margin: 0 auto 16px;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        .page footer {
+            height: 90px;
+            margin: 18px 16px 16px;
+            display: grid;
+            place-items: center;
+            background: #4CAF50;
+            color: #ffffff;
+        }
+
+        @media (max-width: 760px) {
+            .page header,
+            .feature-row {
+                grid-template-columns: 1fr;
+            }
+
+            .page nav ul {
+                gap: 6px;
+            }
+
+            .page nav a {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <header>
+        <a href="index.html">
+            <img id = "logo" src="media/images/platecheck_logo.png" alt="PlateCheck Logo">
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pages/how-it-works.html">How It Works</a></li>
+                <li><a href="pages/goals.html">Nutrition Goals</a></li>
+            </ul>
+        </nav>
+    </header>
+
+        <section class="page-title">
+            <h1>How it works<br>Getting started with PlateCheck only takes a few minutes. Here’s how it works.</h1>
+        </section>
+
+        <main>
+            <section class="how-it-works">
+                <div class="feature-row">
+                    <div class="step-copy">
+                        <h3>Pick a Goal</h3>
+                        <p>Choose one nutrition goal to focus on, like eating 30 grams of fiber a day or drinking 8 cups of water. Starting with one goal makes it easier to build a habit that sticks.</p>
+                    </div>
+                    <div class="feature-image">
+                        <img src="media/images/platecheck_checklist.png" alt="A PlateCheck goal checklist">
+                    </div>
+                </div>
+
+                <div class="feature-row">
+                    <div class="feature-image">
+                        <img src="media/images/platecheck_meallog.png" alt="A PlateCheck meal log">
+                    </div>
+                    <div class="step-copy">
+                        <h3>Log Your Meals</h3>
+                        <p>Every time you eat, add it to your log. You can enter breakfast, lunch, dinner, and snacks. The sooner you log a meal, the easier it is to remember what you ate.</p>
+                    </div>
+                </div>
+
+                <div class="feature-row">
+                    <div class="step-copy">
+                        <h3>Set Your Daily Summary</h3>
+                        <p>Pick what shows up in your daily summary. If you only care about fiber and water, that’s all you’ll see. You can change it any time your goals change.</p>
+                    </div>
+                    <div class="feature-image">
+                        <img src="media/images/platecheck_hero.png" alt="A PlateCheck daily summary">
+                    </div>
+                </div>
+
+                <div class="feature-row">
+                    <div class="feature-image">
+                        <img src="media/images/platecheck_phone.png" alt="A PlateCheck progress view">
+                    </div>
+                    <div class="step-copy">
+                        <h3>Check Your Progress</h3>
+                        <p>Look at your summary to see how much you’ve had and how much you have left for the day. Small wins each day add up to big changes over time.</p>
+                    </div>
+                </div>
+
+                <div class="tips">
+                    <h3>Tips for Success</h3>
+                    <p>Log your food right after you eat. Be honest, even on days that don’t go perfectly. Celebrate your progress, not just the finish line.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <span>Footer copyright, name, links</span>
+        </footer>
+    </div>
+</body>
+</html>
